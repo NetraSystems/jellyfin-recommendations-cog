@@ -1,0 +1,11 @@
+{
+    "name": "Jellyfin Recommendations",
+    "author": ["RikoxCode - NetraSystems"],
+    "short": "Jellyfin Recommendations - Recommendation tool for a Jellyfin dedicated Discord server.",
+    "description": "This Cog provides a recommendation tool for Jellyfin dedicated Discord servers. A user can ask for any recommendation, and the bot will respond with an direct message containing the recommendation. The recommendation is based on the user's preferences and the content available in the Jellyfin server. The recommendation is generated using AI.",
+    "install_msg": "Thanks for installing the Jellyfin Recommendation Cog! To get started, please use the `[p]recommendationset` command to set up your preferences.",
+    "requirements": [],
+    "tags": ["jellyfin", "recommendations", "ai"],
+    "min_bot_version": "3.5.0",
+    "end_user_data_statement": "This Cog does not store any personal data. All recommendations are generated on-the-fly based on the user's preferences and the content available in the Jellyfin server. No data is stored or retained after the recommendation is provided."
+}

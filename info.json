@@ -1,0 +1,9 @@
+{
+    "name": "NetraSystems",
+    "author": [
+        "RikoxCode - NetraSystems"
+    ],
+    "short": "NetraSystems' Cogs for Red-DiscordBot.",
+    "description": "My cogs focuses on funny implementaions into discord. Nothing more!",
+    "install_msg": "Thank you for installing my repo!\nFor more information on my cogs, or to report any bugs/suggestions, go to my GitHub here: <https://github.com/NetraSystems/Jellyfin-Recommendations-Cog>."
+}
